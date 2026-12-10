@@ -1,7 +1,20 @@
 {
   "username": "Calamytryx",
-  "fetchedAt": "2026-12-09T16:54:55.772Z",
+  "fetchedAt": "2026-12-10T18:25:15.236Z",
   "repos": [
+    {
+      "name": "mask-mk",
+      "full_name": "Calamytryx/mask-mk",
+      "html_url": "https://github.com/Calamytryx/mask-mk",
+      "homepage": null,
+      "description": "Offline face-tracking avatar for streamers: your webcam or phone drives a 3D Minecraft skin in OBS. Rust, MediaPipe, three.js. Linux, Windows, Android, web.",
+      "language": "JavaScript",
+      "updated_at": "2026-12-10T05:51:04Z",
+      "stargazers_count": 0,
+      "topics": [],
+      "archived": false,
+      "fork": false
+    },
     {
       "name": "MineLauncher",
       "full_name": "Calamytryx/MineLauncher",
@@ -127,19 +140,6 @@
       "description": "This is the revamp version of MapaTuro",
       "language": null,
       "updated_at": "2026-08-08T10:22:47Z",
-      "stargazers_count": 0,
-      "topics": [],
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "old-web",
-      "full_name": "Calamytryx/old-web",
-      "html_url": "https://github.com/Calamytryx/old-web",
-      "homepage": null,
-      "description": null,
-      "language": "Hack",
-      "updated_at": "2026-08-08T09:32:25Z",
       "stargazers_count": 0,
       "topics": [],
       "archived": false,
