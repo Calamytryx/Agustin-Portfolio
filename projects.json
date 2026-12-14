@@ -1,6 +1,6 @@
 {
   "username": "Calamytryx",
-  "fetchedAt": "2026-12-12T18:24:54.266Z",
+  "fetchedAt": "2026-12-14T19:29:22.778Z",
   "repos": [
     {
       "name": "mask-mk",
@@ -8,8 +8,8 @@
       "html_url": "https://github.com/Calamytryx/mask-mk",
       "homepage": null,
       "description": "Offline face-tracking avatar for streamers: your webcam or phone drives a 3D Minecraft skin in OBS. Rust, MediaPipe, three.js. Linux, Windows, Android, web.",
-      "language": "JavaScript",
-      "updated_at": "2026-12-10T05:51:04Z",
+      "language": "Makefile",
+      "updated_at": "2026-12-13T13:15:13Z",
       "stargazers_count": 0,
       "topics": [],
       "archived": false,
